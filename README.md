@@ -6,7 +6,7 @@ To support the DevOps community, we keep this page updated with the latest Linux
 
 The following are the Latest Linux Foundation Coupon Codes for certification & training programs.
 
-## [Upto 65% OFF] Linux Foundation Black Friday & Cyber Monday Sale is Live
+## [Upto 65% OFF] Linux Foundation Cyber Monday Sale is Live (Only 4 Days)
 
 The much-awaited Linux Foundation Black Friday and Cyber Monday sale is live now.
 
