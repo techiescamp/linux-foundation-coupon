@@ -6,7 +6,7 @@ To support the DevOps community, we keep this page updated with the latest Linux
 
 The following are the Latest Linux Foundation Coupon Codes for certification & training programs.
 
-## [Upto 65% OFF] Linux Foundation Cyber Monday Sale is Live (Ends Today)
+## [Upto 65% OFF] Linux Foundation Cyber Monday Sale is Live (Extended for 2 Days)
 
 The much-awaited Linux Foundation Black Friday and Cyber Monday sale is live now.
 
@@ -54,7 +54,7 @@ Use code **BFCM26ILTCT** to **save 50%** on the following Instructor-led Trainin
 | Kubernetes for App Developers (LFD459) | Mar 29, 2027 | Virtual, US Central | [LFD459](https://training.linuxfoundation.org/training/kubernetes-for-app-developers/) |
 
 > [!NOTE]
-> ⌛ Act fast—this limited-time extended offer ends on December 7. You have one year of validity to appear for the certification exam after registration
+> ⌛ Act fast—this limited-time extended offer ends on December 9. You have one year of validity to appear for the certification exam after registration
 
 **Important Note:** Everyone who buys between November 27 and December 4, 2026 using these promotion codes is eligible for a $100 voucher. The voucher can be used on an eLearning course, instructor led training course or certification purchased between January 1 and October 31, 2027. 
 
