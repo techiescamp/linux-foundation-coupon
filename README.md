@@ -6,7 +6,7 @@ To support the DevOps community, we keep this page updated with the latest Linux
 
 The following are the Latest Linux Foundation Coupon Codes for certification & training programs.
 
-## [Upto 75% OFF] Linux Foundation Sitewide Holiday Sale 
+## [Upto 75% OFF] Linux Foundation Sitewide Holiday Sale (Expires in 2 Days)
 
 As part of the Sitewide Holiday sale, get upto 75% discount on all the Linux Foundation certifications, IT Professional Programs, e-learning courses, and instructor-led courses
 
