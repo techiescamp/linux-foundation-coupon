@@ -1,4 +1,4 @@
-# Linux Foundation Coupons (Updated For January 2026)
+# Linux Foundation Coupons (Updated For January 2027)
 
 Looking for the latest Linux Foundation coupon codes? We've got you covered.
 
