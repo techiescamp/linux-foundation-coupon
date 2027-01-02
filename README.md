@@ -6,58 +6,6 @@ To support the DevOps community, we keep this page updated with the latest Linux
 
 The following are the Latest Linux Foundation Coupon Codes for certification & training programs.
 
-## [Upto 75% OFF] Linux Foundation Sitewide Holiday Sale (Expires in 2 Days)
-
-As part of the Sitewide Holiday sale, get upto 75% discount on all the Linux Foundation certifications, IT Professional Programs, e-learning courses, and instructor-led courses
-
-CKA, CKAD, CKS, CKNE and other certification exam aspirants can get a flat 40% off using code **GLIDE26CT**.
-
-> [!IMPORTANT]
->**Coupon:** Use code **GLIDE26CT** at [kube.promo/devops](https://kube.promo/devops)
-
-You can get a flat 40% discount using the following bundles with code **GLIDE26CT**
-
-- CKA + CKAD ($330 Savings): [kube.promo/cka-ckad](https://kube.promo/cka-ckad)
-- CKA + CKS Bundle ($330 Savings) [kube.promo/bundle](https://kube.promo/bundle)
-- KCNA + KCSA + CKA + CKAD + CKS + CKNE (40% Discount): [kube.promo/kubestronaut](https://kube.promo/kubestronaut)
-- CKA + CKAD + CKS Exam bundle (40% Discount): [kube.promo/k8s-bundle](https://kube.promo/k8s-bundle)
-- KCNA + CKA ( $258 Savings) [kube.promo/kcka-bundle](https://kube.promo/kcna-cka)
-- KCSA + CKS Exam Bundle ($258 Savings) [kube.promo/kcsa-cks](https://kube.promo/kcsa-cks)
-- KCNA + KCSA Exam Bundle ($170 Savings) [kube.promo/kcna-kcsa](https://kube.promo/kcna-kcsa)
-
-Also get a flat 50% off for the following Kubestronaut Bundles using the below discount code.
-
-> [!IMPORTANT]
->**Coupon:** Use code **12KUBECT**
-
-- Golden Kubestronaut Bundle ($1,297 Savings) [Golden Kubestronaut Bundle](https://training.linuxfoundation.org/certification/golden-kubestronaut-bundle/)
-- Kubestronaut to Golden Kubestronaut Upgrade Bundle ($1,497 Savings) [Kubestronaut to Golden Kubestronaut Upgrade Bundle](https://trainingportal.linuxfoundation.org/collections/kubestronaut-to-golden-kubestronaut-upgrade-bundle)
-- CKA + CKAD + CKS Exam bundle ($622 Savings) [kube.promo/k8s-bundle](https://kube.promo/k8s-bundle)
-
-Get 75% off the following super bundles by using the **12SUPERCT** coupon code at checkout
-
-- Cloud Native Super Bundle ($1,679 Savings) [Cloud Native Super Bundle](https://trainingportal.linuxfoundation.org/collections/cloud-native-containers-package) [CKA Certification & 6 Courses]
-- Cybersecurity Super Bundle ($2,346 Savings) [Cybersecurity Super Bundle](https://trainingportal.linuxfoundation.org/collections/cybersecurity-bundle) [CKA, CKS & LFCS certification & 6 courses]
-- Cloud Native Developer Super Bundle ($1,605 Savings) [Cloud Native Developer Super Bundle](https://trainingportal.linuxfoundation.org/collections/devsecops-super-bundle) [CKAD & 5 Courses]
-
-Additionally, if you're preparing for CKNE, PTCA, and MCPA, you can get 50% off using the **12PATHCT** promo code.
-
-- CKNE Certification Pathway ($322 Savings) [CKNE Certification Pathway](https://training.linuxfoundation.org/certification/ckne-certification-pathway/)
-- PTCA Certification Pathway ($149 Savings) [PTCA Certification Pathway](https://training.linuxfoundation.org/certification/ptca-certification-pathway/)
-- MCPA Certification Pathway ($125 Savings) [MCPA Certification Pathway](https://training.linuxfoundation.org/certification/model-context-protocol-associate-mcpa)
-
-Here are the other discounts you will get (Course + Exam Bundles). Use the below code at checkout to get a flat 60% off.
-
-> [!IMPORTANT]
->**Coupon:** Use code **12BUNCT**
-
-- LFS258 + CKA Bundle ($387 Savings) [LFS258 + CKA Bundle](https://devopscube.com/recommends/lfs258-cka-bundle/)
-- LFD259 + CKAD Bundle ($387 Savings) [LFD259 + CKAD Bundle](https://training.linuxfoundation.org/training/kubernetes-for-developers)
-- LFS260 + CKS Bundle ($387 Savings) [LFS260 + CKS Bundle](https://training.linuxfoundation.org/training/kubernetes-security-essentials-lfs260/)
-
-> [!NOTE]
->Note: This is a limited-time offer! Hurry up and lock in the discount.
-
 ## [Up To 38% OFF] Linux Foundation DevOps Sale (Limited Sale)
 
 As part of the exclusive DevOps sale, get a flat 30% discount on all the Linux Foundation certifications, training programs, skill crews, and IT professional programs, including all bundles like the Kubestronaut.
@@ -167,6 +115,58 @@ Get up to 35% off Linux Foundation Certifications like CKA, CKAD, etc., skill cr
 **Redeem here:** Use code SCRIPT20 at [Linux Foundation Coupon](https://kube.promo/devops)
 
 𝗡𝗼𝘁𝗲: This offer ends in just 1 week, so don't delay and miss the window on this very special offer.
+
+## [Upto 75% OFF] Linux Foundation Sitewide Holiday Sale [Expired]
+
+As part of the Sitewide Holiday sale, get upto 75% discount on all the Linux Foundation certifications, IT Professional Programs, e-learning courses, and instructor-led courses
+
+CKA, CKAD, CKS, CKNE and other certification exam aspirants can get a flat 40% off using code **GLIDE26CT**.
+
+> [!IMPORTANT]
+>**Coupon:** Use code **GLIDE26CT** at [kube.promo/devops](https://kube.promo/devops)
+
+You can get a flat 40% discount using the following bundles with code **GLIDE26CT**
+
+- CKA + CKAD ($330 Savings): [kube.promo/cka-ckad](https://kube.promo/cka-ckad)
+- CKA + CKS Bundle ($330 Savings) [kube.promo/bundle](https://kube.promo/bundle)
+- KCNA + KCSA + CKA + CKAD + CKS + CKNE (40% Discount): [kube.promo/kubestronaut](https://kube.promo/kubestronaut)
+- CKA + CKAD + CKS Exam bundle (40% Discount): [kube.promo/k8s-bundle](https://kube.promo/k8s-bundle)
+- KCNA + CKA ( $258 Savings) [kube.promo/kcka-bundle](https://kube.promo/kcna-cka)
+- KCSA + CKS Exam Bundle ($258 Savings) [kube.promo/kcsa-cks](https://kube.promo/kcsa-cks)
+- KCNA + KCSA Exam Bundle ($170 Savings) [kube.promo/kcna-kcsa](https://kube.promo/kcna-kcsa)
+
+Also get a flat 50% off for the following Kubestronaut Bundles using the below discount code.
+
+> [!IMPORTANT]
+>**Coupon:** Use code **12KUBECT**
+
+- Golden Kubestronaut Bundle ($1,297 Savings) [Golden Kubestronaut Bundle](https://training.linuxfoundation.org/certification/golden-kubestronaut-bundle/)
+- Kubestronaut to Golden Kubestronaut Upgrade Bundle ($1,497 Savings) [Kubestronaut to Golden Kubestronaut Upgrade Bundle](https://trainingportal.linuxfoundation.org/collections/kubestronaut-to-golden-kubestronaut-upgrade-bundle)
+- CKA + CKAD + CKS Exam bundle ($622 Savings) [kube.promo/k8s-bundle](https://kube.promo/k8s-bundle)
+
+Get 75% off the following super bundles by using the **12SUPERCT** coupon code at checkout
+
+- Cloud Native Super Bundle ($1,679 Savings) [Cloud Native Super Bundle](https://trainingportal.linuxfoundation.org/collections/cloud-native-containers-package) [CKA Certification & 6 Courses]
+- Cybersecurity Super Bundle ($2,346 Savings) [Cybersecurity Super Bundle](https://trainingportal.linuxfoundation.org/collections/cybersecurity-bundle) [CKA, CKS & LFCS certification & 6 courses]
+- Cloud Native Developer Super Bundle ($1,605 Savings) [Cloud Native Developer Super Bundle](https://trainingportal.linuxfoundation.org/collections/devsecops-super-bundle) [CKAD & 5 Courses]
+
+Additionally, if you're preparing for CKNE, PTCA, and MCPA, you can get 50% off using the **12PATHCT** promo code.
+
+- CKNE Certification Pathway ($322 Savings) [CKNE Certification Pathway](https://training.linuxfoundation.org/certification/ckne-certification-pathway/)
+- PTCA Certification Pathway ($149 Savings) [PTCA Certification Pathway](https://training.linuxfoundation.org/certification/ptca-certification-pathway/)
+- MCPA Certification Pathway ($125 Savings) [MCPA Certification Pathway](https://training.linuxfoundation.org/certification/model-context-protocol-associate-mcpa)
+
+Here are the other discounts you will get (Course + Exam Bundles). Use the below code at checkout to get a flat 60% off.
+
+> [!IMPORTANT]
+>**Coupon:** Use code **12BUNCT**
+
+- LFS258 + CKA Bundle ($387 Savings) [LFS258 + CKA Bundle](https://devopscube.com/recommends/lfs258-cka-bundle/)
+- LFD259 + CKAD Bundle ($387 Savings) [LFD259 + CKAD Bundle](https://training.linuxfoundation.org/training/kubernetes-for-developers)
+- LFS260 + CKS Bundle ($387 Savings) [LFS260 + CKS Bundle](https://training.linuxfoundation.org/training/kubernetes-security-essentials-lfs260/)
+
+> [!NOTE]
+>Note: This is a limited-time offer! Hurry up and lock in the discount.
 
 ## 35% OFF Two-Day Flash Sale [Expired]
 
